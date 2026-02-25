@@ -115,7 +115,7 @@ mapRoute.model.events.add('requestsuccess', () => {
             distance: km.toFixed(1),
             duration: duration,
             rate: RATES[size],
-            total: total
+            total: total,
             speed: speed
         };
 
